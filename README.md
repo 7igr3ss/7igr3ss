@@ -15,8 +15,6 @@ I build and study tools that help security professionals understand, test, and i
 ## Featured Projects
 
 - [ApiWordlists](https://github.com/7igr3ss/ApiWordlists) - Curated wordlists, dictionaries, and payloads for API security testing and fuzzing
-- [Powershell-Scripts-for-Hackers-and-Pentesters](https://github.com/7igr3ss/Powershell-Scripts-for-Hackers-and-Pentesters) - PowerShell resources for Windows red-team and penetration-testing workflows
-- [sherlock](https://github.com/7igr3ss/sherlock) - Username discovery across social media platforms
 - [python_projects](https://github.com/7igr3ss/python_projects) - A collection of Python security and utility projects
 
 ## Tech and Research Interests
